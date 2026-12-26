@@ -429,6 +429,11 @@ h1, h2, h3 {
   color: var(--lavender-dark);
 }
 
+.product-info .product-includes {
+  font-size: 14px;
+  line-height: 1.4;
+}
+
 /* ===== Party Decor & Planning ===== */
 .split {
   display: flex;
