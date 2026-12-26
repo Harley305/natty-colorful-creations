@@ -300,6 +300,12 @@ h1, h2, h3 {
   color: var(--ink);
 }
 
+.occasion-price {
+  margin-top: -8px;
+  font-size: 14px;
+  color: var(--ink-soft);
+}
+
 /* ===== Seasonal feature ===== */
 .seasonal-wrap {
   padding-bottom: 64px;
