@@ -265,6 +265,78 @@
     </div>
   </section>
 
+  <!-- Order Request Form -->
+  <section id="order" class="section order">
+    <div class="container">
+      <div class="section-title">
+        <h2>Start Your Order</h2>
+        <span class="title-line"></span>
+      </div>
+
+      <div class="order-steps">
+        <div class="order-step"><span>1</span><p>Tell me what you're dreaming up</p></div>
+        <div class="order-step"><span>2</span><p>I'll reply with a price and an invoice</p></div>
+        <div class="order-step"><span>3</span><p>Pay securely, and I'll make it and ship it to you</p></div>
+      </div>
+
+      <form class="order-form" action="https://formspree.io/f/abcd1234" method="POST">
+        <input type="hidden" name="_subject" value="New order request from the website">
+
+        <div class="form-row">
+          <label>Your name *<input type="text" name="name" required></label>
+          <label>Email *<input type="email" name="email" required></label>
+        </div>
+
+        <div class="form-row">
+          <label>Phone<input type="tel" name="phone"></label>
+          <label>Date you need it by *<input type="date" name="date_needed" required></label>
+        </div>
+
+        <div class="form-row">
+          <label>What would you like? *
+            <select name="item" required>
+              <option value="">Choose one</option>
+              <option>Gift basket or crate</option>
+              <option>Favors or gift bags</option>
+              <option>Party decor or centerpiece</option>
+              <option>Something else</option>
+            </select>
+          </label>
+          <label>Occasion *
+            <select name="occasion" required>
+              <option value="">Choose one</option>
+              <option>Birthday</option>
+              <option>Baby shower</option>
+              <option>Valentine's Day</option>
+              <option>Holiday</option>
+              <option>Sports</option>
+              <option>Just because</option>
+              <option>Other</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="form-row">
+          <label>Theme or colors<input type="text" name="theme" placeholder="e.g. Wicked, pink and gold, Dodgers"></label>
+          <label>Name to personalize<input type="text" name="personalized_name" placeholder="Leave blank if none"></label>
+        </div>
+
+        <div class="form-row">
+          <label>How many?<input type="number" name="quantity" min="1" value="1"></label>
+          <label>Budget<input type="text" name="budget" placeholder="e.g. $50 to $75"></label>
+        </div>
+
+        <label>Shipping address *<textarea name="shipping_address" rows="3" required></textarea></label>
+
+        <label>Anything else I should know?<textarea name="notes" rows="4" placeholder="Ideas, likes, inspiration links, or a photo you saw on my Instagram"></textarea></label>
+
+        <p class="order-terms">Please order at least 1 week ahead. Custom &amp; personalized items are final sale. No payment is taken now. I'll reach out to confirm details first.</p>
+
+        <button type="submit" class="btn">Send My Order Request</button>
+      </form>
+    </div>
+  </section>
+
   <!-- NEW SECTIONS GO HERE -->
 
   <!-- Footer -->

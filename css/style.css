@@ -745,6 +745,101 @@ h1, h2, h3 {
   color: #BFB3D6;
 }
 
+/* ===== Order Form ===== */
+.order {
+  background: var(--lavender-soft);
+}
+
+.order-steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  max-width: 900px;
+  margin: 0 auto 36px;
+}
+
+.order-step {
+  text-align: center;
+}
+
+.order-step span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--lavender-dark);
+  color: var(--white);
+  font-family: var(--font-display);
+  font-size: 20px;
+}
+
+.order-step p {
+  margin: 10px 0 0;
+  color: var(--ink-soft);
+}
+
+.order-form {
+  max-width: 760px;
+  margin: 0 auto;
+  background: var(--white);
+  border-radius: var(--radius);
+  padding: 36px;
+  box-shadow: 0 10px 30px rgba(91, 63, 140, 0.08);
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.order-form label {
+  display: block;
+  margin-bottom: 18px;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.order-form input,
+.order-form select,
+.order-form textarea {
+  display: block;
+  width: 100%;
+  margin-top: 6px;
+  padding: 12px 14px;
+  border: 2px solid var(--lavender);
+  border-radius: 12px;
+  font-family: var(--font-body);
+  font-size: 16px;
+  font-weight: 400;
+  color: var(--ink);
+  background: var(--white);
+}
+
+.order-form input:focus,
+.order-form select:focus,
+.order-form textarea:focus {
+  outline: none;
+  border-color: var(--lavender-dark);
+}
+
+.order-terms {
+  font-size: 14px;
+  color: var(--ink-soft);
+  background: var(--pink-soft);
+  border-radius: 12px;
+  padding: 14px 16px;
+}
+
+.order-form .btn {
+  border: none;
+  cursor: pointer;
+  font-size: 17px;
+  width: 100%;
+}
+
 /* ===== Phone & tablet layout (keep at the bottom) ===== */
 @media (max-width: 960px) {
   .hero-photo {
@@ -782,6 +877,17 @@ h1, h2, h3 {
   .main-nav {
     justify-content: center;
     gap: 14px 18px;
+  }
+  .order-steps,
+  .form-row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+  .order-step {
+    margin-bottom: 16px;
+  }
+  .order-form {
+    padding: 24px 18px;
   }
 }
 
